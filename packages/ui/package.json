@@ -1,0 +1,27 @@
+{
+  "name": "@yadunex/ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./theme": "./src/theme.ts",
+    "./brand": "./src/brand.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p .",
+    "test": "node --test src/*.test.ts"
+  },
+  "peerDependencies": {
+    "react": "^19"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "react": "^19",
+    "typescript": "5.9.3",
+    "@types/node": "^22"
+  },
+  "dependencies": {
+    "lucide-react": "1.86.0"
+  }
+}
